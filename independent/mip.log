@@ -1,0 +1,11 @@
+200 Optimal obj 34.0 bound 34.0000 nodes 3 |D| 34 hits True table 34 2s
+300 Optimal obj 56.0 bound 56.0000 nodes 547 |D| 56 hits True table 56 11s
+345 Optimal obj 65.0 bound 65.0000 nodes 1189 |D| 65 hits True table 65 18s
+410 Optimal obj 81.0 bound 81.0000 nodes 6320 |D| 81 hits True table 81 57s
+425 Optimal obj 84.0 bound 84.0000 nodes 2955 |D| 84 hits True table 84 34s
+440 Optimal obj 89.0 bound 89.0000 nodes 20098 |D| 89 hits True table 89 176s
+430 Optimal obj 87.0 bound 87.0000 nodes 11015 |D| 87 hits True table 87 116s
+426 Optimal obj 85.0 bound 85.0000 nodes 8582 |D| 85 hits True table 85 93s
+429 Optimal obj 86.0 bound 86.0000 nodes 6732 |D| 86 hits True table 86 66s
+438 Optimal obj 87.99999999999996 bound 88.0000 nodes 5730 |D| 88 hits True table 88 74s
+443 Optimal obj 89.0 bound 89.0000 nodes 4252 |D| 89 hits True table 89 47s
