@@ -10,6 +10,7 @@ def need(c, m):
 
 def quads(maxn, enum_max=443):
     """rows in the order of FORMAT.txt"""
+    enum_max = max(enum_max, maxn)  # (extension 25/12: enumeration must reach the table size)
     s = {}
     for a in range(1, enum_max+1):
         for b in range(a+1, enum_max+1):
